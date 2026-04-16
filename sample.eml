@@ -1,0 +1,54 @@
+From: "Microsoft Security Team" <account-protection@verification-support.com>
+To: "User" <victim@example.com>
+Subject: Action Required: Unusual sign-in activity
+Date: Wed, 15 Apr 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<head>
+<style>
+    .button {
+        background-color: #0067b8;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        display: inline-block;
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+</style>
+</head>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333;">
+    <div style="max-width: 600px; margin: auto; border: 1px solid #ddd; padding: 20px;">
+        <img src="https://logincdn.msauth.net/shared/1.0/content/images/microsoft_logo_ee5c8d9fb6248c938fd0dc19370e90bd.svg" width="108" alt="Microsoft">
+        <h2 style="color: #1b1b1b;">Unusual sign-in activity</h2>
+        <p>We detected something unusual about a recent sign-in for your account.</p>
+        
+        <table style="width: 100%; background-color: #f2f2f2; padding: 15px; margin: 20px 0;">
+            <tr>
+                <td><strong>Sign-in details:</strong></td>
+            </tr>
+            <tr>
+                <td>Country/region: Russia/Moscow</td>
+            </tr>
+            <tr>
+                <td>IP address: 185.222.57.18</td>
+            </tr>
+            <tr>
+                <td>Date: April 15, 2026 09:42 AM (GMT)</td>
+            </tr>
+        </table>
+
+        <p>If this was not you, please review your recent activity and secure your account immediately.</p>
+        
+        <a href="https://soc-sigma.vercel.app" class="button">Review recent activity</a>
+
+        <p style="font-size: 12px; color: #666; margin-top: 30px;">
+            To opt out or learn more about security notifications, click here.<br>
+            Microsoft Corporation, One Microsoft Way, Redmond, WA 98052
+        </p>
+    </div>
+
+    <img src="https://soc-sigma.vercel.app/white_pixel.png" width="1" height="1" style="display:none;">
+</body>
+</html>
